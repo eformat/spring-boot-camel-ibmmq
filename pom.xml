@@ -20,7 +20,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <fuse.version>7.4.0.fuse-sb2-740019-redhat-00005</fuse.version>
         <fabric8.maven.plugin.version>4.2.0</fabric8.maven.plugin.version>
-        <ch.qos.logback.version>1.2.3</ch.qos.logback.version>
+        <ch.qos.logback.version>1.5.33</ch.qos.logback.version>
         <logstash-logback-encoder.version>5.3</logstash-logback-encoder.version>
         <spring-cloud-kubernetes.version>1.0.3.RELEASE</spring-cloud-kubernetes.version>
         <pooled.jms.version>1.1.0</pooled.jms.version>
